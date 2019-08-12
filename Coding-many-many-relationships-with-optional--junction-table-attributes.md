@@ -16,10 +16,16 @@ In the primary key's model class, define the relation as a "get" function with t
 ### Pass the records from the controller to the detail view
 In addition to passing the primary table record as the model, pass the related secondary record set using an ArrayDataProvider, such as:
 
-        return $this->render('view', [
-            'model' => $model,
-            'orgs' => new ArrayDataProvider([ 'allModels' => $model->organizations ]),
-        ]);
+    return $this->render('view', [
+        'model' => $model,
+        'orgs' => new ArrayDataProvider([ 'allModels' => $model->organizations ]),
+    ]);
+Note that the controller has to provide a "use" statement for the ArrayDataProvider.
+
+    use yii\data\ArrayDataProvider;
+Also, $model may not be defined separately in the controller, but it is more efficient to do so, so that it can be reused in the ArrayDataProvider call:
+
+    $model = $this->findModel($id);
 ### Display the secondary records
 To display the secondary records in a GridView on the primary table's detail view, simply use the variable passed from the controller. For example:
 
@@ -55,4 +61,9 @@ In the view's GridView column set, use a callback function to return a junction 
                 'city'
                 ]
         ]); 
-Note that the best technique for retrieving multiple junction table attributes is currently left to a future exercise. :-)
+You will probably have to declare the model file of the junction table, for example,
+
+    use app\models\Contact;
+
+### Multiple junction table attributes
+The best technique for retrieving multiple junction table attributes is currently left to a future exercise. :-)
