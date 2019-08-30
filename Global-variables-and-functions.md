@@ -6,4 +6,11 @@ A "Globals" class was created in _components\Globals.php_, as a child class of t
     Yii::$app->globals->var['key'] = 'expr';
 ## To read a global variable
     Yii::$app->globals->var['key']
+# Date Formatting
+A global function is provided to format a MySQL Date, Time, or DateTime field. This proved to be rather trickier than I would have thought, so the solution is captured in this global function:
+
+    Yii::$app->globals->formatSQLDate($data->field, $format)
+
+The available format codes are those at https://www.php.net/manual/en/function.date.php
+
 
