@@ -6,6 +6,7 @@ Each admin CRUD page should include the following UI features, if appropriate, b
 * Date/Time Formats
 * Date/Time Pickers
 * Phone Formats
+* Zip Code 0-Padding
 * Active/Inactive Color Coding
 * Appropriate action column icons
 
