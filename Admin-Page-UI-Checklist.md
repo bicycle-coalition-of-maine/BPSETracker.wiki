@@ -1,0 +1,10 @@
+Each admin CRUD page should include the following UI features, if appropriate, before it can be considered finished:
+* Meaningful Screen Title
+* Breadcrumb Trail
+* Meaningful Labels
+* Major Entities Linked
+* Date/Time Formats
+* Date/Time Pickers
+* Phone Formats
+* Active/Inactive Color Coding
+
