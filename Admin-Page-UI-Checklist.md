@@ -1,5 +1,5 @@
 Each admin CRUD page should include the following UI features, if appropriate, before it can be considered finished:
-* Meaningful Screen Title, consistent with menu item
+* Consistency of Menu Item Label, Screen Title, and Model Label
 * Breadcrumb Trail
 * Meaningful Labels
 * Major Entities Linked
