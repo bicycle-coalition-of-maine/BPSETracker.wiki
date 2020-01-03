@@ -3,4 +3,4 @@ Anyone who currently has access to the admin screens can provide others with the
 1. If the person already exists in the database, update their record. If they don't, create them.
 1. At the person update or create screen (whichever you used), check the `IsAdmin` button at the bottom of the screen, and enter a password for them, then let them know what it is.
 
-**IMPORTANT**: For the moment, though this _will_ be fixed soon, there is a problem with updating the password field multiple times, so until that is fixed, the person's record CANNOT be edited again, by anyone, after you've assigned them a password, unless you are changing their password again. This is [Issue #5](https://github.com/bicycle-coalition-of-maine/BPSETracker/issues/5) in the [Issues List](https://github.com/bicycle-coalition-of-maine/BPSETracker/issues), and is among the higher priority items. After this is fixed, they will be able to change their own password once they are already an admin.
+(Note: There was initially a problem with this, but it has now been resolved. See [Issue #5](https://github.com/bicycle-coalition-of-maine/BPSETracker/issues/5) for details.)
