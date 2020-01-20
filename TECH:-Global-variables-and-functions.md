@@ -12,5 +12,14 @@ A global function is provided to format a MySQL Date, Time, or DateTime field. T
     Yii::$app->globals->formatSQLDate($data->field, $format)
 
 The available format codes are those at https://www.php.net/manual/en/function.date.php
+# Phone Number Formatting
+The BPSE database stores all phone numbers in a standardized format of 10 numeric digits with no punctuation. Formatting is applied when it is displayed, through this function.
 
+    Yii::$app->globals->formatPhone($phoneString, $format)
 
+`$format` is one of the following:
+* `(` (207)831-2735
+* `-` 207-831-2735
+* `.` 207.831.2735
+
+For completeness, the function will also format 7-digit phone numbers, omitting the area code portion.
