@@ -26,3 +26,6 @@ Email is sent through the Google SMTP relay for BCM's non-profit Google account.
                 'password' => 'xxxxx',
             ]
 `
+
+## Public Web Root
+The default public web folder for Yii is "web", so that is reflected in my localhost setup and in this code. At SiteGround, it needs to be called "public_html", with identical contents.
