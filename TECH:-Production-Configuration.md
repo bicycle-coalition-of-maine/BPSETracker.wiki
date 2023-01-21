@@ -28,6 +28,7 @@ Email is sent through the Google SMTP relay for BCM's non-profit Google account.
                 'username' => 'xxxxx',
                 'password' => 'xxxxx',
             ]
+        ],
 ```
 
 ## Public Web Root
